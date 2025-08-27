@@ -1,0 +1,33 @@
+{
+  "call_id": "clinic001",
+  "transcript": [
+    {
+      "speaker": "user",
+      "text": "Merhaba, ben Mehmet Yılmaz."
+    },
+    {
+      "speaker": "agent",
+      "text": "Telefon numaranızı alabilir miyim?"
+    },
+    {
+      "speaker": "user",
+      "text": "+905551112233"
+    },
+    {
+      "speaker": "agent",
+      "text": "Hangi tedavi ile ilgileniyorsunuz?"
+    },
+    {
+      "speaker": "user",
+      "text": "Burun estetiği hakkında randevu almak istiyorum."
+    },
+    {
+      "speaker": "agent",
+      "text": "Ne zaman gelmek istersiniz?"
+    },
+    {
+      "speaker": "user",
+      "text": "18 Eylül saat 14:00 uygundur."
+    }
+  ]
+}

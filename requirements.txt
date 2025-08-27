@@ -1,0 +1,5 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+phonenumbers==8.13.43
+dateparser==1.2.0
+pytz==2024.1
